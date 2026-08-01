@@ -1,0 +1,56 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Flask Specific
+instance/
+.webassets-cache
+
+# Environment Variables & Secrets (NEVER commit these)
+.env
+.flaskenv
+*.env
+secret_key.txt
+*.cfg
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and Distribution
+dist/
+build/
+*.egg-info/
+*.exe
+activate
+activate.*
+deactivate.*
+*.h
+
+# IDE and Code Editors
+.vscode/
+.idea/
+Lib/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
